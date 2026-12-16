@@ -1,0 +1,80 @@
+# =====================================================================
+# RasterNET · πρότυπο .gitignore για WordPress repos (ALLOWLIST)
+#
+# Αρχή: ΑΠΟΚΛΕΙΕΤΑΙ ΟΛΑ, επιτρέπονται ΜΟΝΟ οι δικοί μας φάκελοι.
+# Έτσι ό,τι δεν ονομάσαμε ρητά (WordPress core, plugins/themes τρίτων,
+# uploads, backups, dumps) δεν μπορεί να ανέβει κατά λάθος.
+#
+# Χρήση: αντίγραψε το αρχείο στη ρίζα του repo ως `.gitignore` και αντικατάστησε τα
+# <child-theme-slug>, <custom-plugin-slug>, <custom-mu-plugin>.php
+# με τα πραγματικά ονόματα. Σβήσε τις γραμμές που δεν χρειάζονται.
+# =====================================================================
+
+# 1) Αγνόησε τα πάντα στη ρίζα
+/*
+
+# 2) Επίτρεψε μόνο αρχεία τεκμηρίωσης/ρυθμίσεων του repo
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CLAUDE.md
+!/docs/
+!/.github/
+
+# 3) Επίτρεψε μόνο τον δικό μας κώδικα μέσα στο wp-content
+!/wp-content/
+/wp-content/*
+
+#    Child theme (ΟΧΙ το parent theme)
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/<child-theme-slug>/
+
+#    Custom plugins (ΟΧΙ plugins τρίτων: WooCommerce, Elementor Pro κ.λπ.)
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/<custom-plugin-slug>/
+
+#    Custom must-use plugins
+!/wp-content/mu-plugins/
+/wp-content/mu-plugins/*
+!/wp-content/mu-plugins/<custom-mu-plugin>.php
+
+# 4) ΠΟΤΕ, ούτε μέσα στους επιτρεπόμενους φακέλους
+#    (μπαίνει τελευταίο ώστε να υπερισχύει των κανόνων "!" παραπάνω)
+wp-config.php
+wp-config-*.php
+.env
+.env.*
+*.env
+auth.json
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.wpress
+*.bak
+*.log
+**/uploads/
+**/cache/
+**/upgrade/
+**/backup*/
+**/backups/
+**/updraft/
+**/ai1wm-backups/
+**/node_modules/
+**/vendor/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

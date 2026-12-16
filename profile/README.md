@@ -1,26 +1,25 @@
 # RasterNET
 
-**Web & Software Development Agency · Ελλάδα**
+**Web & Software Development Agency · Αθήνα & Μυτιλήνη**
 
-Σχεδιάζουμε, αναπτύσσουμε και υποστηρίζουμε ψηφιακές λύσεις για επιχειρήσεις: από εταιρικά websites και e-shops μέχρι εφαρμογές και την υποδομή που τις κρατά online.
+Πρακτικές και βιώσιμες ψηφιακές λύσεις για επιχειρήσεις, με πάνω από 15 χρόνια εμπειρίας. Σχεδιάζουμε, αναπτύσσουμε και υποστηρίζουμε από εταιρικά websites και e-shops μέχρι εφαρμογές και την υποδομή που τα κρατά online και ασφαλή.
 
 ## Τι κάνουμε
 
-- **Websites & e-shops:** WordPress, WooCommerce, custom themes και plugins
-- **Εφαρμογές:** web εφαρμογές και εργαλεία κατά παραγγελία
-- **SEO & digital marketing:** τεχνικό SEO, βελτιστοποίηση και καμπάνιες
-- **Hosting & email:** φιλοξενία, επαγγελματική υποδομή email, συντήρηση
-- **Τεχνική υποστήριξη:** ενημερώσεις, ασφάλεια και παρακολούθηση των sites μας
-
-## Πώς δουλεύουμε
-
-- Κάθε αλλαγή περνά από staging πριν φτάσει στο live site
-- Code review μέσω pull requests
-- Ασφάλεια από τον σχεδιασμό: κανένα secret στον κώδικα, ενημερωμένα plugins, έλεγχοι πριν από κάθε deploy
+- **Websites & e-shops:** WordPress, WooCommerce, custom themes και plugins, hosting και domains
+- **Εφαρμογές:** web και mobile εφαρμογές, καθώς και λογισμικό για myDATA (ΑΑΔΕ), e-POS, Cloud Ergani και B2B/B2G
+- **Digital Marketing & SEO:** Google Ads, Meta campaigns, email marketing και automations, τεχνικό SEO
+- **Branding & γραφικός σχεδιασμός:** λογότυπα, εταιρική ταυτότητα, έντυπα και banners
+- **Κυβερνοασφάλεια:** SaaS και cloud λύσεις προστασίας από διαδικτυακές απειλές
+- **Υποδομές IT:** δίκτυα, servers, CCTV, VoIP, IoT και POS
+- **Τεχνική υποστήριξη:** απομακρυσμένη υποστήριξη, συντήρηση και παρακολούθηση
+- **Ψηφιακός μετασχηματισμός:** συμβουλευτική και υλοποίηση (π.χ. προγράμματα Go Digital)
 
 ## Επικοινωνία
 
-🌐 [rasternet.gr](https://rasternet.gr) · ✉️ [info@rasternet.gr](mailto:info@rasternet.gr) · 💼 [LinkedIn](https://www.linkedin.com/company/rasternet)
+🌐 [rasternet.gr](https://rasternet.gr) · ✉️ info@rasternet.gr · 💼 [LinkedIn](https://www.linkedin.com/company/rasternet)
+
+📍 Πετρούπολη, Αττική · Μυτιλήνη, Λέσβος
 
 ---
 

@@ -17,7 +17,7 @@
 
 ## Επικοινωνία
 
-🌐 [rasternet.gr](https://rasternet.gr) · ✉️ info@rasternet.gr · 💼 [LinkedIn](https://www.linkedin.com/company/rasternet)
+🌐 [rasternet.gr](https://rasternet.gr) · ✉️ info@rasternet.gr · 💼 [LinkedIn](https://www.linkedin.com/company/109741900/)
 
 📍 Πετρούπολη, Αττική · Μυτιλήνη, Λέσβος
 
